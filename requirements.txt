@@ -1,0 +1,22 @@
+## Instruções de Uso
+
+1. **Clonar o repositório**
+
+
+2. **Abrir o notebook no Google Colab**
+- Acesse diretamente pelo link:  
+  [Abrir no Colab](https://colab.research.google.com/github/VGNelo/TelecomX_parte2_Alura-ONE/blob/main/TelecomX_parte2_BR.ipynb)
+
+3. **Instalar dependências (para execução local)**
+
+4. **Executar o notebook**
+- Siga as células na ordem apresentada.  
+- O pipeline inclui: pré-processamento, modelagem, avaliação e conclusão estratégica.  
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+
